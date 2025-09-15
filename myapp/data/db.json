@@ -1,0 +1,813 @@
+{
+  "businessUsers": [
+    {
+      "id": "1",
+      "firstName": "Ada",
+      "lastName": "Lovelace",
+      "name": "Ada Lovelace",
+      "email": "ada@example.com",
+      "password": "adaLovelace",
+      "suspended": false,
+      "isTop": true,
+      "followers": "3.4k",
+      "points": "14k",
+      "avatar": "../user1.jpg",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "firstName": "John",
+      "lastName": "Doe",
+      "name": "John Doe",
+      "email": "john@example.com",
+      "password": "johnDoe",
+      "suspended": true,
+      "isTop": true,
+      "followers": "3.4k",
+      "points": "14k",
+      "avatar": "../user2.jpg",
+      "role": "user"
+    },
+    {
+      "firstName": "Chinwe",
+      "lastName": "Okafor",
+      "email": "chinwe@example.com",
+      "role": "user",
+      "followers": "3.4k",
+      "points": "13k",
+      "isTop": true,
+      "suspended": false,
+      "password": "chinweOkafor",
+      "name": "Chinwe Okafor",
+      "avatar": "/..//..//../../user3.jpg",
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "firstName": "Daniel",
+      "lastName": "King",
+      "name": "Daniel King",
+      "email": "daniel@example.com",
+      "password": "danielKing",
+      "suspended": false,
+      "isTop": true,
+      "followers": "5k",
+      "points": "15k",
+      "avatar": "../user4.jpg",
+      "role": "user"
+    },
+    {
+      "id": "5",
+      "firstName": "Amarachi",
+      "lastName": "Chuka",
+      "name": "Amarachi Chuka",
+      "email": "amarachi@example.com",
+      "password": "amarachiChuka",
+      "suspended": false,
+      "isTop": true,
+      "followers": "2k",
+      "points": "10k",
+      "avatar": "../user1.jpg",
+      "role": "user"
+    },
+    {
+      "id": "6",
+      "firstName": "Sheila",
+      "lastName": "Adaeze",
+      "name": "Sheila Adaeze",
+      "email": "sheila@example.com",
+      "password": "sheilaAdaeze",
+      "suspended": false,
+      "isTop": true,
+      "followers": "8k",
+      "points": "8k",
+      "avatar": "../user2.jpg",
+      "role": "user"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Restaurants",
+      "slug": "restaurants"
+    },
+    {
+      "id": "2",
+      "name": "Tech & IT",
+      "slug": "tech"
+    },
+    {
+      "id": "3",
+      "name": "Health & Wellness",
+      "slug": "health"
+    },
+    {
+      "id": "4",
+      "name": "Fashion & Beauty",
+      "slug": "fashion"
+    }
+  ],
+  "businesses": [
+    {
+      "id": "1",
+      "name": "Garden Grill",
+      "images": [
+        "https://picsum.photos/seed/gardengrill/640/480"
+      ],
+      "img": "./GardenGrill.jpeg",
+      "distance": 2.4,
+      "likes": 125,
+      "review": 33,
+      "rating": 4.3,
+      "lat": 4.8156,
+      "lng": 7.0498,
+      "description": "Casual outdoor restaurant serving grilled seafood and local dishes.",
+      "categoryId": 1,
+      "categorySlug": "restaurants",
+      "ownerId": 1,
+      "editorsChoice": true,
+      "isJustListed": false,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Port Harcourt Tech Hub",
+      "images": [
+        "https://picsum.photos/seed/phtechhub/640/480"
+      ],
+      "img": "./techHub.jpeg",
+      "distance": 3.1,
+      "likes": 210,
+      "review": 58,
+      "rating": 4.8,
+      "lat": 4.8172,
+      "lng": 7.0484,
+      "description": "Innovation space offering coworking and training for startups.",
+      "categoryId": 2,
+      "categorySlug": "tech",
+      "ownerId": 2,
+      "editorsChoice": true,
+      "isJustListed": true,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Zen Spa & Wellness",
+      "images": [
+        "https://picsum.photos/seed/zenspawellness/640/480"
+      ],
+      "img": "./spaWellness.jpeg",
+      "distance": 1.8,
+      "likes": 95,
+      "review": 20,
+      "rating": 4.4,
+      "lat": 4.8168,
+      "lng": 7.0505,
+      "description": "Luxury spa offering massages, facials, and wellness treatments.",
+      "categoryId": 3,
+      "categorySlug": "health",
+      "ownerId": 3,
+      "editorsChoice": false,
+      "isJustListed": true,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "name": "Chic Boutique",
+      "categorySlug": "fashion",
+      "distance": "2",
+      "lat": 4.8142,
+      "lng": 7.0521,
+      "rating": 4.8,
+      "review": 38,
+      "editorsChoice": true,
+      "isJustListed": true,
+      "recommeded": false,
+      "description": "Trending fashion stores with clothing, shoes and accessories.",
+      "img": "/.././chicBoutique.jpeg",
+      "ownerId": 4,
+      "id": "4",
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Naija Bites",
+      "images": [
+        "https://picsum.photos/seed/naijabites/640/480"
+      ],
+      "img": "./naijaBites.jpeg",
+      "distance": 0.9,
+      "likes": 140,
+      "review": 38,
+      "rating": 4.3,
+      "lat": 4.8159,
+      "lng": 7.0487,
+      "description": "Healthy meals and smoothie bar in the heart of the city.",
+      "categoryId": 1,
+      "categorySlug": "restaurants",
+      "ownerId": 3,
+      "editorsChoice": false,
+      "isJustListed": false,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Skyline Rooftop",
+      "images": [
+        "https://picsum.photos/seed/skylinerooftop/640/480"
+      ],
+      "img": "./skylineRooftop.jpeg",
+      "distance": 2.6,
+      "likes": 250,
+      "review": 75,
+      "rating": 4.9,
+      "lat": 4.8179,
+      "lng": 7.0512,
+      "description": "Rooftop bar with panoramic views of Port Harcourt.",
+      "categoryId": 1,
+      "categorySlug": "restaurants",
+      "ownerId": 2,
+      "editorsChoice": true,
+      "isJustListed": true,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Elite Gym",
+      "images": [
+        "https://picsum.photos/seed/elitegym/640/480"
+      ],
+      "img": "./eliteGym.jpeg",
+      "distance": 3.4,
+      "likes": 160,
+      "review": 42,
+      "rating": 4.4,
+      "lat": 4.8193,
+      "lng": 7.05,
+      "description": "Modern fitness center with personal trainers and group classes.",
+      "categoryId": 3,
+      "categorySlug": "health",
+      "ownerId": 4,
+      "editorsChoice": false,
+      "isJustListed": false,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Digital Edge Solutions",
+      "images": [
+        "https://picsum.photos/seed/digitaledge/640/480"
+      ],
+      "img": "./digitalEdgeSolutions.jpeg",
+      "distance": 2.2,
+      "likes": 190,
+      "review": 50,
+      "rating": 4.7,
+      "lat": 4.8154,
+      "lng": 7.0492,
+      "description": "IT consultancy and custom software development.",
+      "categoryId": 2,
+      "categorySlug": "tech",
+      "ownerId": 1,
+      "editorsChoice": true,
+      "isJustListed": false,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Bloom Hair Studio",
+      "images": [
+        "https://picsum.photos/seed/bloomhair/640/480"
+      ],
+      "img": "./bloomHairStudio.jpeg",
+      "distance": 1.3,
+      "likes": 130,
+      "review": 29,
+      "rating": 4.2,
+      "lat": 4.816,
+      "lng": 7.0508,
+      "description": "Full-service salon for haircuts, coloring, and styling.",
+      "categoryId": 4,
+      "categorySlug": "fashion",
+      "ownerId": 3,
+      "editorsChoice": false,
+      "isJustListed": true,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Riverside Café",
+      "images": [
+        "https://picsum.photos/seed/riversidecafe/640/480"
+      ],
+      "img": "./riversideCafe.jpeg",
+      "distance": 2.9,
+      "likes": 220,
+      "review": 60,
+      "rating": 4.8,
+      "lat": 4.8185,
+      "lng": 7.0525,
+      "description": "Cozy coffee shop with river views and fresh pastries.",
+      "categoryId": 1,
+      "categorySlug": "restaurants",
+      "ownerId": 4,
+      "editorsChoice": true,
+      "isJustListed": false,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Mile One Market Eats",
+      "images": [
+        "https://picsum.photos/seed/mileoneeats/640/480"
+      ],
+      "img": "./market.jpeg",
+      "distance": 4.1,
+      "likes": 88,
+      "review": 19,
+      "rating": 4,
+      "lat": 4.802,
+      "lng": 7.017,
+      "description": "Busy canteen with local favorites and quick bites.",
+      "categoryId": 1,
+      "categorySlug": "restaurants",
+      "ownerId": 2,
+      "editorsChoice": false,
+      "isJustListed": true,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "DLine Fitness Club",
+      "images": [
+        "https://picsum.photos/seed/dlinefitness/640/480"
+      ],
+      "img": "./dlineFitnessClub.jpeg",
+      "distance": 3.6,
+      "likes": 112,
+      "review": 24,
+      "rating": 4.3,
+      "lat": 4.823,
+      "lng": 7.032,
+      "description": "Neighborhood gym with cardio and strength zones.",
+      "categoryId": 3,
+      "categorySlug": "health",
+      "ownerId": 1,
+      "editorsChoice": false,
+      "isJustListed": false,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Uyo Street Tech Repairs",
+      "images": [
+        "https://picsum.photos/seed/uyotech/640/480"
+      ],
+      "img": "./techRepairs.jpeg",
+      "distance": 2.7,
+      "likes": 76,
+      "review": 17,
+      "rating": 3.9,
+      "lat": 4.828,
+      "lng": 7.061,
+      "description": "Laptop and phone diagnostics, parts, and upgrades.",
+      "categoryId": 2,
+      "categorySlug": "tech",
+      "ownerId": 3,
+      "editorsChoice": false,
+      "isJustListed": true,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Silverbird Galleria Café",
+      "images": [
+        "https://picsum.photos/seed/silverbirdcafe/640/480"
+      ],
+      "img": "./silverbirdCafe.jpeg",
+      "distance": 3,
+      "likes": 165,
+      "review": 41,
+      "rating": 4.5,
+      "lat": 4.813,
+      "lng": 7.039,
+      "description": "Light meals and beverages beside the cinema complex.",
+      "categoryId": 1,
+      "categorySlug": "restaurants",
+      "ownerId": 4,
+      "editorsChoice": true,
+      "isJustListed": false,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "name": "Garrison Fashion House",
+      "images": [
+        "https://picsum.photos/seed/garrisonfashion/640/480"
+      ],
+      "img": "./fashionHouse.jpeg",
+      "distance": 2.5,
+      "likes": 102,
+      "review": 23,
+      "rating": 4.1,
+      "lat": 4.804,
+      "lng": 7.036,
+      "description": "Contemporary outfits, footwear, and accessories.",
+      "categoryId": 4,
+      "categorySlug": "fashion",
+      "ownerId": 2,
+      "editorsChoice": false,
+      "isJustListed": true,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "name": "Trans-Amadi Greens",
+      "images": [
+        "https://picsum.photos/seed/transamadigreens/640/480"
+      ],
+      "img": "./transamadiGreens.jpeg",
+      "distance": 4.8,
+      "likes": 134,
+      "review": 31,
+      "rating": 4.2,
+      "lat": 4.826,
+      "lng": 7.06,
+      "description": "Healthy salad bar and smoothie stop.",
+      "categoryId": 1,
+      "categorySlug": "restaurants",
+      "ownerId": 1,
+      "editorsChoice": false,
+      "isJustListed": false,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "name": "Old GRA MedCare",
+      "images": [
+        "https://picsum.photos/seed/oldgramedcare/640/480"
+      ],
+      "img": "./oldMedcare.jpeg",
+      "distance": 1.6,
+      "likes": 90,
+      "review": 22,
+      "rating": 4,
+      "lat": 4.825,
+      "lng": 7.034,
+      "description": "Clinic offering diagnostics and physiotherapy services.",
+      "categoryId": 3,
+      "categorySlug": "health",
+      "ownerId": 4,
+      "editorsChoice": false,
+      "isJustListed": false,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "name": "Artisan Coffee Roasters",
+      "images": [
+        "https://picsum.photos/seed/artisancoffeeph/640/480"
+      ],
+      "img": "./artisanCoffee.jpeg",
+      "distance": 2.1,
+      "likes": 178,
+      "review": 49,
+      "rating": 4.4,
+      "lat": 4.821,
+      "lng": 7.054,
+      "description": "Specialty coffee roastery and pastry counter.",
+      "categoryId": 1,
+      "categorySlug": "restaurants",
+      "ownerId": 3,
+      "editorsChoice": true,
+      "isJustListed": false,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 3,
+          "OwnerName": "Daniel King",
+          "OwnerRating": 4,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "name": "Eleme Tech Park",
+      "images": [
+        "https://picsum.photos/seed/elemetechpark/640/480"
+      ],
+      "img": "./transAmadiMotors.jpg",
+      "distance": 6.2,
+      "likes": 143,
+      "review": 36,
+      "rating": 4.3,
+      "lat": 4.844,
+      "lng": 7.074,
+      "description": "Startup incubator and shared offices near Eleme axis.",
+      "categoryId": 2,
+      "categorySlug": "tech",
+      "ownerId": 2,
+      "editorsChoice": true,
+      "isJustListed": true,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "name": "Ada George Fashion Collective",
+      "images": [
+        "https://picsum.photos/seed/adageorgefashion/640/480"
+      ],
+      "img": "./adaGeorgeFashion.jpeg",
+      "distance": 5.3,
+      "likes": 97,
+      "review": 18,
+      "rating": 4.1,
+      "lat": 4.859,
+      "lng": 6.997,
+      "description": "Local designers’ showroom for bespoke outfits.",
+      "categoryId": 4,
+      "categorySlug": "fashion",
+      "ownerId": 1,
+      "editorsChoice": false,
+      "isJustListed": true,
+      "recommended": true,
+      "reviewArray": [
+        {
+          "reviewId": 1,
+          "OwnerName": "Victor Okafor",
+          "OwnerRating": 4.6,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        },
+        {
+          "reviewId": 2,
+          "OwnerName": "Grace Anike",
+          "OwnerRating": 3.2,
+          "OwnerReview": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione qui iste mollitia recusandae animi minima quo adipisci repellat! Dolores vel sequi dicta numquam vero esse voluptatum modi possimus tempore nobis."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "/suspendedUsers": "/users?suspended=true",
+  "/topUsers": "/users?isTop=true&_sort=score&_order=desc",
+  "/businesses/editors_choice": "/businesses?editorsChoice=true&_sort=rating&_order=desc",
+  "/businesses/just_listed": "/businesses?isJustListed=true&_sort=rating&_order=desc",
+  "/businesses/recommended": "/businesses?recommended=true&_sort=rating&_order=desc",
+  "/categories/:id/businesses": "/businesses?categoryId=:id",
+  "/categories/:slug/businesses": "/businesses?categorySlug=:slug",
+  "/users/:id/businesses": "/businesses?ownerId=:id"
+}
+
+
+
+
+
+
+
+

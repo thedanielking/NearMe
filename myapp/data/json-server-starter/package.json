@@ -1,0 +1,12 @@
+{
+  "name": "json-server-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "json-server -w db.json -r routes.json -p 4000"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}
